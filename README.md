@@ -19,6 +19,12 @@
 
 ---
 
+
+## Tech Stack
+
+- **Languages**: TypeScript, JavaScript, CSS, Shell, Dockerfile, HTML, PowerShell, Batchfile
+- **Frameworks & Libraries**: Docker
+
 ## What is GitMesh?
 
 **GitMesh Community Edition** is an open-source multi-agent orchestration runtime and governed MCP server purpose-built for open source projects. It enables AI agent teams — Triage, PR Review, Docs, Security, Community, Onboarding, and Release — to handle maintainer work autonomously, with every connected tool (Claude Code, Copilot, Cursor, Codex, Gemini CLI, and more) governed by a single maintainer-defined Policy-as-Code layer via OPA.
